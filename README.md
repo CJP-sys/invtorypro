@@ -2,6 +2,8 @@
 
 InventoryPro is a web-based inventory management project for organizing products and stock across warehouses. It brings common inventory workflows—products, suppliers, purchasing, sales, and reporting—into one browser interface.
 
+**[Open the InventoryPro demo](https://inventory-00.web.app)** — the viewer experience uses sample data and is read-only.
+
 The application is built with HTML, CSS, and vanilla JavaScript. Firebase Authentication provides sign-in, and Cloud Firestore stores administrator data. The project is hosted with Firebase Hosting.
 
 > **Project status:** This is an early-stage student project. The deployed app includes a read-only viewer experience with sample data; administrator features require an authorized Firebase account and a configured Firebase project. Review the setup and security notes before using it with real business data.
@@ -71,4 +73,4 @@ Issues and pull requests are welcome. For a proposed change, describe the proble
 
 ## License
 
-No license file is currently included. Unless a license is added, the project is not explicitly licensed for reuse or redistribution.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
